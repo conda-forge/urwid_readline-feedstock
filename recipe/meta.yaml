@@ -1,5 +1,5 @@
 {% set name = "urwid_readline" %}
-{% set version = "0.15.1" %}
+{% set version = "0.17.0" %}
 
 
 package:
@@ -7,11 +7,11 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/urwid_readline-{{ version }}.tar.gz
-  sha256: 9301444b86d58f7d26388506b704f142cefd193888488b4070d3a0fdfcfc0f84
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/urwid_readline-{{ version }}.tar.gz
+  sha256: ea506acd4a23d7c0e91f7313e9f8c8e15efc75a300edec1e7b3c31db895aca04
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
 
